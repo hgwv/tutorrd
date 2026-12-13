@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Physics · Energy unit · tutorrd</title>
+  <meta name="description" content="Freshman physics energy unit: work, power, kinetic and potential energy, conservation of energy. Notes, examples, practice and videos.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="logo" href="index.html">tutor<span>rd</span></a>
+      <nav class="class-tabs">
+        <a href="index.html">Home</a>
+        <a href="physics.html" class="active">Physics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <span class="pill">Physics · Unit: Energy</span>
+      <h1>Energy: work, power, KE, GPE &amp; conservation</h1>
+      <p>Everything from Energy Worksheets 1.0 to 4.0, explained step by step, so you can catch up on anything you missed in class.</p>
+    </div>
+
+    <nav class="section-nav">
+      <a href="#this-week">📅 This week</a>
+      <a href="#essentials">⭐ Essentials</a>
+      <a href="#lessons">📖 Notes</a>
+      <a href="#calculator">🎢 Energy chart tool</a>
+      <a href="#videos">▶️ Videos</a>
+      <a href="#practice">✏️ Practice</a>
+    </nav>
+
+    <!-- ===================== THIS WEEK ===================== -->
+    <!-- Update this section every week. -->
+    <section class="block week" id="this-week">
+      <h2>📅 What to know this week</h2>
+      <p class="sub">We're wrapping up the Energy unit. By the end of the week you should be able to do all of this:</p>
+      <ul class="checklist">
+        <li>Calculate <b>work</b> (W = Fd) and <b>power</b> (P = W/t), and know their units (J and W)</li>
+        <li>Calculate <b>GPE</b> (mgh) and <b>KE</b> (½mv²), and solve backwards for height or speed</li>
+        <li>Explain what happens to KE when speed doubles or triples (×4, ×9)</li>
+        <li>Fill in a <b>GPE / KE / ME energy chart</b> for a falling object, swing or roller coaster</li>
+        <li>Use <b>conservation of energy</b> to find a speed or height (use energy, not kinematics!)</li>
+        <li>Explain where "lost" energy goes (thermal energy) and why skids get 4× longer at 2× speed</li>
+        <li>Trace everyday energy (food, coal, wind, hydro) back to the sun</li>
+      </ul>
+      <div class="callout tip"><b>Worksheets in this unit</b>1.0 Work &amp; power · 2.0 GPE &amp; KE · 3.0 ME &amp; conservation · 3.5 Conservation practice (in class) · 4.0 Real-world energy</div>
+    </section>
+
+    <!-- ===================== ESSENTIALS ===================== -->
+    <section class="block" id="essentials">
+      <h2>⭐ Essentials</h2>
+      <p class="sub">The cheat sheet. If you only learn one thing from this page, learn these.</p>
+
+      <div class="formula-grid">
+        <div class="formula"><div class="name">Work</div><div class="eq">W = F × d</div><div class="unit">joules (J) = N·m</div></div>
+        <div class="formula"><div class="name">Power</div><div class="eq">P = W ÷ t</div><div class="unit">watts (W) = J/s</div></div>
+        <div class="formula"><div class="name">Gravitational PE</div><div class="eq">GPE = mgh</div><div class="unit">joules (J)</div></div>
+        <div class="formula"><div class="name">Kinetic energy</div><div class="eq">KE = ½mv²</div><div class="unit">joules (J)</div></div>
+        <div class="formula"><div class="name">Mechanical energy</div><div class="eq">ME = GPE + KE</div><div class="unit">joules (J)</div></div>
+        <div class="formula"><div class="name">Weight (lifting force)</div><div class="eq">F = mg</div><div class="unit">newtons (N)</div></div>
+      </div>
+
+      <table class="vars">
+        <tr><th>Symbol</th><th>Means</th><th>Unit</th></tr>
+        <tr><td class="mono">m</td><td>mass</td><td>kilograms (kg). Convert grams: 250 g = 0.250 kg</td></tr>
+        <tr><td class="mono">g</td><td>gravity</td><td>10 m/s² (what our class uses; the exact value is 9.8)</td></tr>
+        <tr><td class="mono">h</td><td>height</td><td>meters (m)</td></tr>
+        <tr><td class="mono">v</td><td>speed</td><td>meters per second (m/s)</td></tr>
+        <tr><td class="mono">t</td><td>time</td><td>seconds (s). Convert minutes: 5 min = 300 s</td></tr>
+      </table>
+
+      <h3>The big ideas</h3>
+      <ul>
+        <li><b>Energy</b> is the ability to do work. <b>Work</b> is energy being transferred by a force. Both are measured in joules.</li>
+        <li><b>Law of conservation of energy:</b> energy can't be created or destroyed. It only changes form, so the total always stays the same.</li>
+        <li>With no friction, <b>mechanical energy (ME) stays constant</b>. GPE turns into KE as things fall, and KE turns into GPE as things rise.</li>
+        <li>With friction, ME goes down, but the energy isn't gone. It becomes <b>thermal energy</b> (heat).</li>
+      </ul>
+
+      <h3>Solving backwards</h3>
+      <div class="formula-grid">
+        <div class="formula"><div class="name">Speed from KE</div><div class="eq">v = √(2KE ÷ m)</div></div>
+        <div class="formula"><div class="name">Height from GPE</div><div class="eq">h = GPE ÷ (mg)</div></div>
+        <div class="formula"><div class="name">Dropped from rest</div><div class="eq">v = √(2gh)</div></div>
+        <div class="formula"><div class="name">Launched up at speed v</div><div class="eq">h = v² ÷ (2g)</div></div>
+      </div>
+
+      <div class="callout trap"><b>Common mistakes</b>
+        Forgetting to square v in KE · using grams instead of kg · using minutes instead of seconds · forgetting the square root when solving for speed · thinking a force that doesn't move anything does work (it does 0 J).
+      </div>
+    </section>
+
+    <!-- ===================== NOTES / LESSONS ===================== -->
+    <section class="block" id="lessons">
+      <h2>📖 Notes</h2>
+      <p class="sub">Click a lesson to open it. Each one matches a worksheet.</p>
+
+      <!-- Lesson 1 -->
+      <details class="lesson" open>
+        <summary><span>1. Work &amp; power <span class="ws">Worksheet 1.0</span></span></summary>
+        <div class="body">
+          <h4>Work</h4>
+          <p>You can define work two ways:</p>
+          <ul>
+            <li><b>In words:</b> work is the transfer of energy to an object by a force.</li>
+            <li><b>As a formula:</b> <span class="mono">W = F × d</span>, which is force times the distance moved <i>in the direction of the force</i>.</li>
+          </ul>
+          <p>The unit of work is the <b>joule (J)</b>. 1 J = 1 newton × 1 meter.</p>
+
+          <div class="callout trap"><b>No movement means no work</b>
+            A book sitting on a table has a normal force pushing up on it, but the book isn't moving, so the normal force does <b>0 J</b> of work. A force also does no work if it's sideways (perpendicular) to the motion.
+          </div>
+
+          <h4>Lifting things</h4>
+          <p>To lift something at a constant speed, you push up with a force equal to its weight: <span class="mono">F = mg</span>. Then the work is <span class="mono">W = mg × h</span>.</p>
+
+          <div class="example">
+            <div class="q">Example: You lift a 3.0 kg backpack 2.0 m in 4.0 s. Find the force, work and power.</div>
+            <ol>
+              <li>Force: F = mg = 3.0 × 10 = <b>30 N</b></li>
+              <li>Work: W = F × d = 30 × 2.0 = <b>60 J</b></li>
+              <li>Power: P = W ÷ t = 60 ÷ 4.0 = <b>15 W</b></li>
+            </ol>
+          </div>
+
+          <h4>Power</h4>
+          <p><b>Power</b> is how fast work is done, or how fast energy is transformed: <span class="mono">P = W ÷ t</span>. The unit is the <b>watt (W)</b>, and 1 W = 1 joule per second.</p>
+          <p>Flip the formula to get energy: <span class="mono">W = P × t</span>. A 60 W bulb uses 60 J <i>every second</i>, so in 1 minute it uses 60 × 60 = <b>3,600 J</b>.</p>
+
+          <div class="callout tip"><b>Horsepower</b>
+            James Watt invented the horsepower in the 1700s to sell his steam engines. He compared them to the horses they replaced. <b>1 hp ≈ 746 W.</b> To find work from horsepower, convert to watts first, then use W = P × t.
+          </div>
+        </div>
+      </details>
+
+      <!-- Lesson 2 -->
+      <details class="lesson">
+        <summary><span>2. Kinetic &amp; gravitational potential energy <span class="ws">Worksheet 2.0</span></span></summary>
+        <div class="body">
+          <p><b>Energy</b> is the ability to do work, and it's measured in joules (J). It comes in many forms. In this unit there are two main ones:</p>
+          <ul>
+            <li><b>Gravitational potential energy (GPE)</b> is energy due to <b>position</b> (height): <span class="mono">GPE = mgh</span></li>
+            <li><b>Kinetic energy (KE)</b> is energy due to <b>motion</b>: <span class="mono">KE = ½mv²</span></li>
+          </ul>
+
+          <h4>GPE only cares about height</h4>
+          <p>It doesn't matter if you carry a box up the stairs or lift it straight up. The GPE only depends on how high it ends up, not the path it took. When you lift something at a constant speed, <b>the work you do = the GPE it gains</b>.</p>
+          <p>GPE is proportional to height, so <b>double the height means double the GPE</b>.</p>
+
+          <h4>KE cares a LOT about speed</h4>
+          <p>Speed is squared in the KE formula, so:</p>
+          <table class="vars">
+            <tr><th>If speed is…</th><th>KE becomes…</th></tr>
+            <tr><td>2× faster</td><td><b>4×</b> bigger (2²)</td></tr>
+            <tr><td>3× faster</td><td><b>9×</b> bigger (3²)</td></tr>
+            <tr><td>half as fast</td><td><b>¼</b> as big</td></tr>
+          </table>
+          <p>If two things have the <b>same KE</b>, the lighter one must be moving faster. A mouse with the same KE as an elephant would be going <i>way</i> faster.</p>
+
+          <div class="example">
+            <div class="q">Example: What's the KE of a 2.0 kg ball rolling at 5.0 m/s?</div>
+            <ol><li>KE = ½ × 2.0 × 5.0² = ½ × 2.0 × 25 = <b>25 J</b></li></ol>
+          </div>
+
+          <div class="example">
+            <div class="q">Example (solving backwards): A 10 kg rock has 500 J of KE. How fast is it moving?</div>
+            <ol>
+              <li>Start with 500 = ½ × 10 × v²</li>
+              <li>500 = 5 × v², so v² = 100</li>
+              <li>v = √100 = <b>10 m/s</b></li>
+            </ol>
+          </div>
+
+          <div class="example">
+            <div class="q">Example: A 150 g baseball is thrown straight up at 20 m/s. How high does it go?</div>
+            <ol>
+              <li>Convert the mass: 150 g = 0.15 kg</li>
+              <li>KE = ½ × 0.15 × 20² = <b>30 J</b>. That's also how much work it could do.</li>
+              <li>At the top, all of that KE has become GPE: 30 = 0.15 × 10 × h</li>
+              <li>h = 30 ÷ 1.5 = <b>20 m</b></li>
+            </ol>
+          </div>
+
+          <div class="callout tip"><b>Ball thrown up</b>
+            KE is largest at the <b>bottom</b> (when it leaves or returns to your hand). GPE is largest at the <b>top</b>, where the ball stops for an instant.
+          </div>
+        </div>
+      </details>
+
+      <!-- Lesson 3 -->
+      <details class="lesson">
+        <summary><span>3. Mechanical energy &amp; conservation of energy <span class="ws">Worksheets 3.0 &amp; 3.5</span></span></summary>
+        <div class="body">
+          <p><b>Mechanical energy</b> is the total of potential and kinetic energy: <span class="mono">ME = GPE + KE</span>.</p>
+          <p><b>Law of conservation of energy:</b> energy cannot be created or destroyed, only changed from one form to another. If we ignore friction, <b>ME stays the same at every point</b>.</p>
+
+          <h4>The energy chart method (works for almost every problem)</h4>
+          <ol>
+            <li>Fill in the <b>starting</b> column: GPE = mgh and KE = ½mv² (KE is 0 if it starts "from rest").</li>
+            <li>Add them to get ME. Then <b>copy that same ME into every column</b>.</li>
+            <li>Find GPE at each other point using its height.</li>
+            <li>KE = ME − GPE.</li>
+            <li>Need a speed? Use v = √(2KE ÷ m).</li>
+          </ol>
+
+          <div class="example">
+            <div class="q">Example: A 100 kg roller coaster car is released from rest at the top of a 20 m hill. Find its speed at 5 m high and at the bottom.</div>
+            <table class="chart">
+              <tr><th></th><th>Top (20 m)</th><th>5 m high</th><th>Bottom (0 m)</th></tr>
+              <tr><td class="rowhead">GPE (J)</td><td>20,000</td><td>5,000</td><td>0</td></tr>
+              <tr><td class="rowhead">KE (J)</td><td>0</td><td>15,000</td><td>20,000</td></tr>
+              <tr><td class="rowhead">ME (J)</td><td>20,000</td><td>20,000</td><td>20,000</td></tr>
+            </table>
+            <ol>
+              <li>At 5 m: v = √(2 × 15,000 ÷ 100) = √300 ≈ <b>17.3 m/s</b></li>
+              <li>At the bottom: v = √(2 × 20,000 ÷ 100) = √400 = <b>20 m/s</b></li>
+            </ol>
+          </div>
+
+          <div class="callout tip"><b>What if it starts with a push?</b>
+            If the car is already moving at the top, it has KE there too, so <b>KE and ME change in the starting column, but GPE doesn't</b> (the height is the same). With a 10 m/s push, the car above starts with 5,000 J of KE, so ME = 25,000 J everywhere and it's faster at every point.
+          </div>
+
+          <h4>Will it make it up the ramp?</h4>
+          <p>Compare the KE it has with the GPE it would need at the top.</p>
+          <div class="example">
+            <div class="q">Example: A 2.0 kg block slides at 6.0 m/s toward a frictionless ramp that is 2.0 m tall. Does it make it?</div>
+            <ol>
+              <li>KE it has: ½ × 2.0 × 6.0² = 36 J</li>
+              <li>GPE needed at the top: 2.0 × 10 × 2.0 = 40 J</li>
+              <li>36 J &lt; 40 J, so <b>it doesn't make it</b>. It stops where GPE = 36 J: h = 36 ÷ 20 = <b>1.8 m</b>.</li>
+            </ol>
+          </div>
+
+          <h4>Swings, pendulums &amp; "no mass given"</h4>
+          <p>When you're not given the mass, just write <b>m</b>. Every term has an m in it, so it cancels out.</p>
+          <div class="example">
+            <div class="q">Example: A kid on a rope swing starts 3.0 m above the ground moving at 2.0 m/s and reaches 7.0 m/s at the lowest point. How high is the lowest point?</div>
+            <ol>
+              <li>ME at top = ME at bottom: m(10)(3.0) + ½m(2.0)² = m(10)h + ½m(7.0)²</li>
+              <li>Cancel m: 30 + 2 = 10h + 24.5</li>
+              <li>10h = 7.5, so h = <b>0.75 m</b></li>
+            </ol>
+          </div>
+          <p>Same trick: an object pushed from the bottom at speed v rises to <span class="mono">h = v² ÷ (2g)</span>, and an object dropped from height h lands at <span class="mono">v = √(2gh)</span>. Mass doesn't matter!</p>
+
+          <div class="callout trap"><b>Use energy, not kinematics</b>
+            On these worksheets, solve with energy charts and ME = GPE + KE, not with the motion equations from the last unit.
+          </div>
+        </div>
+      </details>
+
+      <!-- Lesson 4 -->
+      <details class="lesson">
+        <summary><span>4. Energy in the real world <span class="ws">Worksheet 4.0</span></span></summary>
+        <div class="body">
+          <h4>Nothing is 100% efficient</h4>
+          <p>In real life, some energy always "leaks" out as <b>thermal energy (heat)</b> from friction and air resistance, and some becomes sound. The total energy is still conserved, but less of it stays as useful mechanical energy.</p>
+
+          <h4>Skidding cars: a warning for new drivers</h4>
+          <p>When a car skids to a stop, all of its KE turns into thermal energy in the tires and road. If you drive <b>2× as fast</b>, you have <b>4× the KE</b> (because v is squared), so you skid about <b>4× as far</b> to get rid of it.</p>
+
+          <h4>Pole vault-style problems</h4>
+          <p>Running KE turns into GPE at the top. If they just clear the bar with zero speed, set ½mv² = mgh. Mass cancels, so <span class="mono">v = √(2gh)</span>. To clear 5 m: v = √(2 × 10 × 5) = √100 = <b>10 m/s</b>.</p>
+
+          <h4>Almost all energy comes from the sun ☀️</h4>
+          <p>The sun's energy comes from <b>nuclear fusion</b>. Here's how it reaches us:</p>
+          <ul>
+            <li><b>Food:</b> sun → plants store it through photosynthesis → you eat the plants, or animals that ate plants.</li>
+            <li><b>Coal (and oil and gas):</b> these are the remains of ancient plants and organisms that stored sunlight millions of years ago. Burning coal releases old solar energy.</li>
+            <li><b>Wind:</b> the sun heats Earth unevenly, which makes air pressure differences, and that makes wind.</li>
+            <li><b>Hydroelectric:</b> the sun evaporates water → it rains on high ground → rivers flow downhill → a dam turns that water's energy into electricity.</li>
+          </ul>
+
+          <h4>Fossil fuels vs. alternatives</h4>
+          <p><b>Downsides of fossil fuels:</b> they release CO₂, which drives climate change. They cause air pollution, they're non-renewable and will run out, and mining and drilling damage the environment.</p>
+          <table class="vars">
+            <tr><th>Alternative</th><th>Pros</th><th>Cons</th></tr>
+            <tr><td>Solar</td><td>Renewable, no emissions while running</td><td>Only works in daylight, needs a lot of space or batteries</td></tr>
+            <tr><td>Wind</td><td>Renewable, cheap once built</td><td>Wind isn't constant, some people object to how turbines look or sound</td></tr>
+            <tr><td>Hydroelectric</td><td>Reliable, can be turned up or down</td><td>Dams flood land and harm river ecosystems</td></tr>
+            <tr><td>Nuclear</td><td>Huge output, very low CO₂</td><td>Radioactive waste, expensive to build</td></tr>
+            <tr><td>Geothermal</td><td>Steady, low emissions</td><td>Only works in certain locations</td></tr>
+          </table>
+          <div class="callout tip"><b>For your research question</b>Pick one source, write the pros and cons in your own words, and cite where you found the information.</div>
+        </div>
+      </details>
+    </section>
+
+    <!-- ===================== CALCULATOR ===================== -->
+    <section class="block" id="calculator">
+      <h2>🎢 Energy chart tool</h2>
+      <p class="sub">Use this to check your energy charts. Type in a roller coaster, dropped ball or swing, and it fills in GPE, KE, ME and speed (no friction, g = 10 m/s²). Do the problem yourself first!</p>
+      <div class="calc">
+        <form id="energy-calc" onsubmit="return false">
+          <label for="mass">Mass (kg)</label>
+          <input id="mass" name="mass" type="number" step="any" value="100">
+          <label for="h0">Starting height (m)</label>
+          <input id="h0" name="h0" type="number" step="any" value="20">
+          <label for="v0">Starting speed (m/s)</label>
+          <input id="v0" name="v0" type="number" step="any" value="0">
+          <div class="hint">0 if it's "released from rest"</div>
+          <label for="points">Other heights to check (m)</label>
+          <input id="points" name="points" type="text" value="15, 5, 0">
+          <div class="hint">Separate with commas</div>
+        </form>
+        <div class="calc-out" id="calc-out"></div>
+      </div>
+    </section>
+
+    <!-- ===================== VIDEOS ===================== -->
+    <section class="block" id="videos">
+      <h2>▶️ Videos</h2>
+      <p class="sub">Short Khan Academy videos that cover the same ideas as the worksheets.</p>
+      <div class="video-grid">
+        <figure class="video">
+          <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/ewfMcg3wRaQ?rel=0" title="Intro to work" loading="lazy" allowfullscreen></iframe></div>
+          <figcaption>Intro to work (Lesson 1)</figcaption>
+        </figure>
+        <figure class="video">
+          <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/pheY_MA1HBE?rel=0" title="Power" loading="lazy" allowfullscreen></iframe></div>
+          <figcaption>Power (Lesson 1)</figcaption>
+        </figure>
+        <figure class="video">
+          <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/e-CAW3fN68M?rel=0" title="Energy intro: kinetic and potential" loading="lazy" allowfullscreen></iframe></div>
+          <figcaption>Energy intro: kinetic &amp; potential (Lesson 2)</figcaption>
+        </figure>
+        <figure class="video">
+          <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/O-9BXpHcOdQ?rel=0" title="Conservation of energy examples" loading="lazy" allowfullscreen></iframe></div>
+          <figcaption>Conservation of energy examples (Lesson 3)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== PRACTICE ===================== -->
+    <section class="block" id="practice">
+      <h2>✏️ Practice</h2>
+      <p class="sub">Khan Academy practice sets open in a new tab. You get instant feedback and hints.</p>
+      <div class="practice-list">
+        <a class="practice-link" target="_blank" rel="noopener" href="https://www.khanacademy.org/science/in-in-class9th-physics-india/in-in-work-energy/in-in-work/e/work-equation-ap-physics-1">
+          <div class="t">Calculating work done by a force</div><div class="d">Lesson 1 · W = Fd</div><div class="go">Practice on Khan Academy →</div></a>
+        <a class="practice-link" target="_blank" rel="noopener" href="https://www.khanacademy.org/science/in-in-class9th-physics-india/in-in-work-energy/in-in-power/e/power-ap1">
+          <div class="t">Power</div><div class="d">Lesson 1 · P = W/t</div><div class="go">Practice on Khan Academy →</div></a>
+        <a class="practice-link" target="_blank" rel="noopener" href="https://www.khanacademy.org/science/in-in-class9th-physics-india/in-in-work-energy/in-in-energy/e/kinetic-energy-exercises-ap1">
+          <div class="t">Using the kinetic energy equation</div><div class="d">Lesson 2 · KE = ½mv²</div><div class="go">Practice on Khan Academy →</div></a>
+        <a class="practice-link" target="_blank" rel="noopener" href="https://www.khanacademy.org/science/in-in-class9th-physics-india/in-in-work-energy/in-in-law-of-conservation-of-energy/e/conservation-of-energy-law-ap-physics-1">
+          <div class="t">Conservation of energy</div><div class="d">Lesson 3 · ME stays constant</div><div class="go">Practice on Khan Academy →</div></a>
+      </div>
+
+      <h3>Check yourself</h3>
+      <p>Try each one, then click to check. (These are new problems, not the worksheet ones.)</p>
+      <ol class="qlist">
+        <li>A 6.0 N force pushes a cart 3.0 m forward. How much work is done?
+          <br><button class="reveal">Show answer</button><div class="answer">W = Fd = 6.0 × 3.0 = <b>18 J</b></div></li>
+        <li>A motor does 900 J of work in 6.0 s. What is its power?
+          <br><button class="reveal">Show answer</button><div class="answer">P = W ÷ t = 900 ÷ 6.0 = <b>150 W</b></div></li>
+        <li>A 1,500 W hair dryer runs for 2 minutes. How much energy does it use?
+          <br><button class="reveal">Show answer</button><div class="answer">2 min = 120 s, so W = P × t = 1,500 × 120 = <b>180,000 J</b></div></li>
+        <li>A 4.0 kg box sits on a shelf 2.5 m high. What is its GPE?
+          <br><button class="reveal">Show answer</button><div class="answer">GPE = mgh = 4.0 × 10 × 2.5 = <b>100 J</b></div></li>
+        <li>A 0.50 kg ball moves at 8.0 m/s. What is its KE?
+          <br><button class="reveal">Show answer</button><div class="answer">KE = ½ × 0.50 × 8.0² = ½ × 0.50 × 64 = <b>16 J</b></div></li>
+        <li>A car triples its speed. What happens to its KE?
+          <br><button class="reveal">Show answer</button><div class="answer">KE goes up by 3² = <b>9 times</b>.</div></li>
+        <li>A 50 kg skater has 1,600 J of KE. How fast is she going?
+          <br><button class="reveal">Show answer</button><div class="answer">v = √(2 × 1,600 ÷ 50) = √64 = <b>8.0 m/s</b></div></li>
+        <li>A ball is dropped from 5.0 m. How fast is it going when it hits the ground (ignore air resistance)?
+          <br><button class="reveal">Show answer</button><div class="answer">v = √(2gh) = √(2 × 10 × 5.0) = √100 = <b>10 m/s</b></div></li>
+        <li>Partway through a fall, an object has 8 J of KE and 12 J of GPE. Lower down, its GPE is 5 J. What is its KE there?
+          <br><button class="reveal">Show answer</button><div class="answer">ME = 8 + 12 = 20 J and stays the same, so KE = 20 − 5 = <b>15 J</b></div></li>
+        <li>A pendulum leaves the bottom of its swing at 6.0 m/s. How high does it rise?
+          <br><button class="reveal">Show answer</button><div class="answer">h = v² ÷ (2g) = 36 ÷ 20 = <b>1.8 m</b> (mass cancels!)</div></li>
+        <li>Why do a bike's brakes get warm when you stop quickly?
+          <br><button class="reveal">Show answer</button><div class="answer">Friction turns the bike's <b>kinetic energy into thermal energy</b>. The energy isn't destroyed, it just changes form.</div></li>
+        <li>How is the energy in your breakfast actually solar energy?
+          <br><button class="reveal">Show answer</button><div class="answer">Fusion in the sun → sunlight → plants store it through <b>photosynthesis</b> → you eat the plants (or animals that ate plants).</div></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>tutorrd · made by a student, for students · Videos and practice by <a href="https://www.khanacademy.org" target="_blank" rel="noopener">Khan Academy</a></footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
