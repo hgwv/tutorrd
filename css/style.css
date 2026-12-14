@@ -54,6 +54,8 @@ a { color: var(--accent); }
   text-decoration: none;
 }
 .logo span { color: var(--accent); }
+.logo { display: inline-flex; align-items: center; }
+.logo img { display: block; margin-right: 8px; }
 
 .class-tabs { display: flex; gap: 6px; height: 100%; overflow-x: auto; }
 .class-tabs a {

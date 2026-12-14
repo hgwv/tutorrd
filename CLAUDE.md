@@ -13,6 +13,7 @@ Plain HTML, CSS and JS. There is nothing to install. Open `index.html` in a brow
 - `css/style.css`: all the styles, shared by every page
 - `js/main.js`: "Show answer" buttons, plus the energy chart practice tool (it only runs on pages that have `#energy-calc`). Students have to fill in every box and press Check before "Show solution" unlocks.
 - `js/online.js` + `js/firebase-config.js`: the "X online" badge next to the logo. It uses Firebase Realtime Database presence (free Spark plan). The badge stays hidden until `firebase-config.js` has a config with `databaseURL`. Every page needs the `#online-badge` span and `<script type="module" src="js/online.js">`.
+- `img/`: the tesseract logo (`logo.svg`) and the browser-tab icons (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`). Every page links them in `<head>`.
 - `database.rules.json`: the Realtime Database rules. Paste them into Firebase console → Realtime Database → Rules. They only allow reading `/online` and writing a single timestamp per visitor.
 
 ## Adding a new class
@@ -25,7 +26,7 @@ Edit the `#this-week` section of each class page.
 
 ## Content rules
 - The content must match exactly what the school's freshmen are learning right now. Base it on Henry's worksheets and notes.
-- **Never post answers to the actual worksheets.** Write new examples and practice problems with different numbers.
+- **Never post answers to the actual worksheets (school rules).** Notes are organized by general topic, never by worksheet, and must not mirror worksheet questions. That means no worked examples shaped like worksheet problems, no shortcut formulas that solve them, and no answers to their conceptual questions. Practice is basic formula checks only.
 - Physics uses g = 10 m/s², the same as the class.
 - Videos are YouTube embeds that use `youtube-nocookie.com/embed/<id>`. Khan Academy practice is linked, not embedded, because Khan Academy pages can't be embedded.
 - Verify every link before adding it.
