@@ -11,6 +11,7 @@
   <header class="topbar">
     <div class="wrap">
       <a class="logo" href="index.html">tutor<span>rd</span></a>
+      <span class="online" id="online-badge" hidden><span class="dot"></span><span class="n">0</span> online</span>
       <nav class="class-tabs">
         <a href="index.html">Home</a>
         <a href="physics.html" class="active">Physics</a>
@@ -222,21 +223,29 @@
     <!-- ===================== CALCULATOR ===================== -->
     <section class="block" id="calculator">
       <h2>🎢 Energy chart tool</h2>
-      <p class="sub">Use this to check your energy charts. Type in a roller coaster, dropped ball or swing, and it fills in GPE, KE, ME and speed (no friction, g = 10 m/s²). Do the problem yourself first!</p>
+      <p class="sub">Practice filling in an energy chart. Set up a situation, fill in every box yourself, then check your answers. You can only see the solution after you've tried every box. (No friction, g = 10 m/s².)</p>
       <div class="calc">
         <form id="energy-calc" onsubmit="return false">
           <label for="mass">Mass (kg)</label>
-          <input id="mass" name="mass" type="number" step="any" value="100">
+          <input id="mass" name="mass" type="number" step="any" value="50">
           <label for="h0">Starting height (m)</label>
-          <input id="h0" name="h0" type="number" step="any" value="20">
+          <input id="h0" name="h0" type="number" step="any" value="10">
           <label for="v0">Starting speed (m/s)</label>
           <input id="v0" name="v0" type="number" step="any" value="0">
-          <div class="hint">0 if it's "released from rest"</div>
+          <div class="hint">0 if it starts "from rest"</div>
           <label for="points">Other heights to check (m)</label>
-          <input id="points" name="points" type="text" value="15, 5, 0">
+          <input id="points" name="points" type="text" value="6, 0">
           <div class="hint">Separate with commas</div>
+          <button type="button" class="btn" id="calc-make">Make a blank chart</button>
         </form>
-        <div class="calc-out" id="calc-out"></div>
+        <div class="calc-out">
+          <div id="calc-chart"></div>
+          <div class="calc-actions">
+            <button type="button" class="btn" id="calc-check">Check my answers</button>
+            <button type="button" class="btn ghost" id="calc-solution" disabled>Show solution</button>
+          </div>
+          <p class="calc-note" id="calc-msg"></p>
+        </div>
       </div>
     </section>
 
@@ -313,5 +322,6 @@
   <footer>tutorrd · made by a student, for students · Videos and practice by <a href="https://www.khanacademy.org" target="_blank" rel="noopener">Khan Academy</a></footer>
 
   <script src="js/main.js"></script>
+  <script type="module" src="js/online.js"></script>
 </body>
 </html>

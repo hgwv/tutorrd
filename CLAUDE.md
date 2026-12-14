@@ -11,11 +11,13 @@ Plain HTML, CSS and JS. There is nothing to install. Open `index.html` in a brow
 - `index.html`: the home page, with a card for each class
 - `physics.html`: the Physics class page (current unit: Energy)
 - `css/style.css`: all the styles, shared by every page
-- `js/main.js`: "Show answer" buttons, plus the energy chart calculator (it only runs on pages that have `#energy-calc`)
+- `js/main.js`: "Show answer" buttons, plus the energy chart practice tool (it only runs on pages that have `#energy-calc`). Students have to fill in every box and press Check before "Show solution" unlocks.
+- `js/online.js` + `js/firebase-config.js`: the "X online" badge next to the logo. It uses Firebase Realtime Database presence (free Spark plan). The badge stays hidden until `firebase-config.js` has a config with `databaseURL`. Every page needs the `#online-badge` span and `<script type="module" src="js/online.js">`.
+- `database.rules.json`: the Realtime Database rules. Paste them into Firebase console → Realtime Database → Rules. They only allow reading `/online` and writing a single timestamp per visitor.
 
 ## Adding a new class
 1. Copy `physics.html` to `<class>.html` and replace the content inside `<main>`.
-2. Add a tab to the `<nav class="class-tabs">` in **every** page.
+2. Add a tab to the `<nav class="class-tabs">` in **every** page. Keep the `#online-badge` span and the `online.js` script tag.
 3. Add a card for it in `index.html`'s `.class-grid`.
 
 ## Weekly update

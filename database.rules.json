@@ -1,0 +1,13 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "online": {
+      ".read": true,
+      "$visitor": {
+        ".write": true,
+        ".validate": "newData.isNumber() && newData.val() <= now"
+      }
+    }
+  }
+}
