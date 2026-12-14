@@ -311,3 +311,5 @@ footer { color: var(--muted); font-size: 14px; padding: 24px 0 48px; text-align:
   section.block { padding: 22px 18px; }
   .hero h1 { font-size: 32px; }
 }
+
+.callout.think { background: #f5f3ff; border-left: 4px solid #7c3aed; }
