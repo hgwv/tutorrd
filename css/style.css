@@ -373,3 +373,12 @@ table.chart.practice .sol { font-size: 13px; color: var(--good); font-weight: 60
   70% { box-shadow: 0 0 0 7px rgba(34,197,94,0); }
   100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); }
 }
+
+/* Geometry transversal diagram */
+.geo-diagram { display: grid; grid-template-columns: 340px 1fr; gap: 24px; align-items: center; margin: 12px 0; }
+.geo-diagram svg { width: 100%; height: auto; background: #fafaff; border: 1px solid var(--line); border-radius: 12px; }
+.geo-diagram .ln { stroke: #1d1d2b; stroke-width: 2.5; }
+.geo-diagram .tr { stroke: var(--accent); stroke-width: 2.5; }
+.geo-diagram .lbl { font: italic 700 16px Georgia, serif; fill: #1d1d2b; }
+.geo-diagram .num { font: 700 15px -apple-system, sans-serif; fill: #b45309; }
+@media (max-width: 760px) { .geo-diagram { grid-template-columns: 1fr; } }

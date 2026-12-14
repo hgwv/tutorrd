@@ -10,6 +10,7 @@ Plain HTML, CSS and JS. There is nothing to install. Open `index.html` in a brow
 
 - `index.html`: the home page, with a card for each class
 - `physics.html`: the Physics class page (current unit: Energy)
+- `geometry.html`: the Geometry class page (honors geometry; current unit: parallel lines & proofs, covering everything from the basics through triangle congruence, midpoint/slope, indirect proof and parallel lines). Built from Henry's Test I topics sheet.
 - `css/style.css`: all the styles, shared by every page
 - `js/main.js`: "Show answer" buttons, plus the energy chart practice tool (it only runs on pages that have `#energy-calc`). Students have to fill in every box and press Check before "Show solution" unlocks.
 - `js/online.js` + `js/firebase-config.js`: the "X online" badge next to the logo. It uses Firebase Realtime Database presence (free Spark plan). The badge stays hidden until `firebase-config.js` has a config with `databaseURL`. Every page needs the `#online-badge` span and `<script type="module" src="js/online.js">`.

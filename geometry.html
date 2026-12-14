@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Geometry · Parallel lines &amp; proofs · tutorrd</title>
+  <meta name="description" content="Freshman honors geometry: postulates and theorems, proofs, triangle congruence, midpoint and slope, indirect proof, and parallel lines. Notes, practice and videos.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="geo">
+  <header class="topbar">
+    <div class="wrap">
+      <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="30" height="30">tutor<span>rd</span></a>
+      <span class="online" id="online-badge" hidden><span class="dot"></span><span class="n">0</span> online</span>
+      <nav class="class-tabs">
+        <a href="index.html">Home</a>
+        <a href="physics.html">Physics</a>
+        <a href="geometry.html" class="active">Geometry</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <span class="pill">Geometry · Unit: Parallel lines &amp; proofs</span>
+      <h1>Geometry: proofs, congruence &amp; parallel lines</h1>
+      <p>Every postulate and theorem you need, from the basics through triangle congruence, coordinates, indirect proof and parallel lines, explained simply.</p>
+    </div>
+
+    <nav class="section-nav">
+      <a href="#this-week">📅 This week</a>
+      <a href="#essentials">⭐ Essentials</a>
+      <a href="#lessons">📖 Notes</a>
+      <a href="#videos">▶️ Videos</a>
+      <a href="#practice">✏️ Practice</a>
+    </nav>
+
+    <!-- ===================== THIS WEEK ===================== -->
+    <!-- Update this section every week. -->
+    <section class="block week" id="this-week">
+      <h2>📅 What to know this week</h2>
+      <p class="sub">Test I is coming up. Here's what it covers. You should be able to:</p>
+      <ul class="checklist">
+        <li>Find a <b>midpoint</b> with the midpoint formula</li>
+        <li>Use the theorem that <b>congruent supplementary angles are right angles</b></li>
+        <li>Handle a <b>"missing diagram"</b> problem: draw it, label it, and set up Given / Prove correctly</li>
+        <li>Know the definitions of <b>parallel lines</b> and a <b>transversal</b>, and name every angle pair (AIA, AEA, CA, SSI, SSE)</li>
+        <li>Use the <b>slope formula</b>, and the slope rules for parallel and perpendicular lines</li>
+        <li>Write a complete <b>indirect proof</b>, with all of the sentences!</li>
+        <li><b>Prove lines are parallel</b> from angle pairs</li>
+        <li>Use the <b>Parallel Postulate</b> and what you can conclude when lines are parallel</li>
+      </ul>
+      <div class="callout tip"><b>Also review</b>The basics (postulates, angle theorems, proof properties) and triangle congruence (SSS, SAS, ASA, AAS, HL, CPCTC). Earlier proofs keep showing up.</div>
+    </section>
+
+    <!-- ===================== ESSENTIALS ===================== -->
+    <section class="block" id="essentials">
+      <h2>⭐ Essentials</h2>
+      <p class="sub">The cheat sheet. Learn these cold.</p>
+
+      <div class="formula-grid">
+        <div class="formula"><div class="name">Midpoint formula</div><div class="eq">( (x₁+x₂)/2 , (y₁+y₂)/2 )</div><div class="unit">average the x's and average the y's</div></div>
+        <div class="formula"><div class="name">Slope formula</div><div class="eq">m = (y₂ − y₁) / (x₂ − x₁)</div><div class="unit">rise over run</div></div>
+        <div class="formula"><div class="name">Parallel lines</div><div class="eq">m₁ = m₂</div><div class="unit">same slope (non-vertical lines)</div></div>
+        <div class="formula"><div class="name">Perpendicular lines</div><div class="eq">m₁ · m₂ = −1</div><div class="unit">opposite reciprocals (neither vertical)</div></div>
+      </div>
+
+      <h3>Angle pairs with a transversal</h3>
+      <div class="geo-diagram">
+        <svg viewBox="0 0 360 260" role="img" aria-label="Two parallel lines cut by a transversal, with angles numbered 1 to 8">
+          <line x1="10" y1="80" x2="350" y2="80" class="ln"/>
+          <line x1="10" y1="190" x2="350" y2="190" class="ln"/>
+          <line x1="250" y1="10" x2="110" y2="250" class="tr"/>
+          <text x="330" y="72" class="lbl">ℓ</text>
+          <text x="330" y="182" class="lbl">m</text>
+          <text x="256" y="24" class="lbl">t</text>
+          <!-- top intersection at (209.2, 80) -->
+          <text x="178" y="70" class="num">1</text>
+          <text x="226" y="70" class="num">2</text>
+          <text x="172" y="102" class="num">3</text>
+          <text x="216" y="102" class="num">4</text>
+          <!-- bottom intersection at (145, 190) -->
+          <text x="114" y="180" class="num">5</text>
+          <text x="162" y="180" class="num">6</text>
+          <text x="108" y="212" class="num">7</text>
+          <text x="152" y="212" class="num">8</text>
+        </svg>
+        <table class="vars">
+          <tr><th>Name</th><th>Where they are</th><th>Example pairs</th></tr>
+          <tr><td><b>AIA</b>: alternate interior angles</td><td>between the lines, opposite sides of t</td><td>3 &amp; 6, 4 &amp; 5</td></tr>
+          <tr><td><b>AEA</b>: alternate exterior angles</td><td>outside the lines, opposite sides of t</td><td>1 &amp; 8, 2 &amp; 7</td></tr>
+          <tr><td><b>CA</b>: corresponding angles</td><td>same position at each intersection</td><td>1 &amp; 5, 2 &amp; 6, 3 &amp; 7, 4 &amp; 8</td></tr>
+          <tr><td><b>SSI</b>: same-side interior angles</td><td>between the lines, same side of t</td><td>3 &amp; 5, 4 &amp; 6</td></tr>
+          <tr><td><b>SSE</b>: same-side exterior angles</td><td>outside the lines, same side of t</td><td>1 &amp; 7, 2 &amp; 8</td></tr>
+        </table>
+      </div>
+      <div class="callout tip"><b>The big rule</b>When ℓ ∥ m: AIA, AEA and CA are <b>congruent</b>. SSI and SSE are <b>supplementary</b> (they add to 180°). It also works backwards: if any one of those is true, the lines are parallel.</div>
+
+      <h3>Triangle congruence shortcuts</h3>
+      <table class="vars">
+        <tr><th>Shortcut</th><th>What you need</th></tr>
+        <tr><td><b>SSS</b></td><td>all three pairs of sides congruent</td></tr>
+        <tr><td><b>SAS</b></td><td>two sides and the angle <i>between</i> them (the included angle)</td></tr>
+        <tr><td><b>ASA</b></td><td>two angles and the side <i>between</i> them (the included side)</td></tr>
+        <tr><td><b>AAS</b></td><td>two angles and a side that is <i>not</i> between them</td></tr>
+        <tr><td><b>HL</b></td><td>right triangles only: hypotenuse and one leg</td></tr>
+        <tr><td><b>CPCTC</b></td><td>once the triangles are congruent, all their matching parts are congruent</td></tr>
+      </table>
+      <div class="callout trap"><b>Not shortcuts!</b><b>SSA</b> and <b>AAA</b> do <i>not</i> prove triangles congruent. And don't use CPCTC until you've already proven the triangles congruent.</div>
+    </section>
+
+    <!-- ===================== NOTES ===================== -->
+    <section class="block" id="lessons">
+      <h2>📖 Notes</h2>
+      <p class="sub">Every topic, in the order you learned it. Click a topic to open it.</p>
+
+      <!-- Building blocks -->
+      <details class="lesson" open>
+        <summary><span>1. The building blocks</span></summary>
+        <div class="body">
+          <p><b>Undefined terms:</b> point, line and plane. Everything else in geometry is defined using these.</p>
+          <ul>
+            <li><b>Segment</b> (AB with a bar over it): part of a line with two endpoints. <b>Ray</b>: starts at one endpoint and goes on forever in one direction.</li>
+            <li><b>Collinear</b> points lie on the same line. <b>Coplanar</b> points or lines lie in the same plane.</li>
+            <li><b>Angle types:</b> acute (less than 90°), <b>right</b> (exactly 90°), obtuse (between 90° and 180°), <b>straight</b> (exactly 180°).</li>
+            <li><b>Congruent</b> (≅) segments have equal lengths. Congruent angles have equal measures.</li>
+            <li>A <b>midpoint</b> divides a segment into two congruent segments. To <b>bisect</b> means to cut into two congruent parts. To <b>trisect</b> means to cut into three.</li>
+            <li>An <b>angle bisector</b> is a ray that divides an angle into two congruent angles. Angle <b>trisectors</b> divide it into three.</li>
+            <li><b>Perpendicular</b> (⊥) lines meet to form right angles.</li>
+            <li><b>Complementary</b> angles add to 90°. <b>Supplementary</b> angles add to 180°.</li>
+          </ul>
+          <div class="callout trap"><b>Watch the notation</b>"AB" with a bar is the segment itself (a shape). "AB" with no bar is its length (a number). You say segments are <i>congruent</i>, and lengths are <i>equal</i>.</div>
+        </div>
+      </details>
+
+      <!-- Properties & postulates -->
+      <details class="lesson">
+        <summary><span>2. Properties &amp; postulates you use as reasons</span></summary>
+        <div class="body">
+          <p>A <b>postulate</b> is accepted without proof. A <b>theorem</b> is proven. Both, plus definitions, can be used as reasons in a proof.</p>
+          <table class="vars">
+            <tr><th>Reason</th><th>What it says</th></tr>
+            <tr><td><b>Reflexive property</b></td><td>Anything is congruent to itself. Use it for a shared side or a shared angle.</td></tr>
+            <tr><td><b>Transitive property</b></td><td>If ∠A ≅ ∠B and ∠B ≅ ∠C, then ∠A ≅ ∠C. The same works for segments.</td></tr>
+            <tr><td><b>Substitution</b></td><td>You can swap in something equal or congruent.</td></tr>
+            <tr><td><b>Addition property</b></td><td>Congruent + congruent = congruent. Add segments or angles that share a piece.</td></tr>
+            <tr><td><b>Subtraction property</b></td><td>Congruent − congruent = congruent.</td></tr>
+            <tr><td><b>Multiplication property</b></td><td>Like multiples of congruent things are congruent. For example, doubles of congruent segments are congruent.</td></tr>
+            <tr><td><b>Division property</b></td><td>Like divisions of congruent things are congruent. For example, halves of congruent angles are congruent.</td></tr>
+            <tr><td><b>Segment/angle addition</b></td><td>The whole equals the sum of its parts: AB + BC = AC when B is between A and C.</td></tr>
+            <tr><td><b>Two points determine a line</b></td><td>Through any two points there is exactly one line. You use this when you draw in a helper segment.</td></tr>
+          </table>
+          <div class="callout tip"><b>Addition vs. subtraction</b>Ask yourself: are you building something <i>bigger</i> out of congruent parts (addition), or taking congruent parts <i>away</i> from congruent wholes (subtraction)?</div>
+        </div>
+      </details>
+
+      <!-- Angle theorems -->
+      <details class="lesson">
+        <summary><span>3. Angle theorems</span></summary>
+        <div class="body">
+          <ul>
+            <li><b>All right angles are congruent.</b> All straight angles are congruent too.</li>
+            <li><b>Congruent supplements theorem:</b> if two angles are supplementary to the same angle (or to congruent angles), they are congruent. The <b>congruent complements</b> theorem works the same way for complementary angles.</li>
+            <li><b>Vertical angles are congruent.</b> Vertical angles are the "X" pairs across from each other when two lines cross.</li>
+            <li><b>Congruent supplements are right:</b> if two angles are both congruent <i>and</i> supplementary, each one is a right angle. (Two equal angles that add to 180° must each be 90°.)</li>
+            <li>Perpendicular lines form congruent adjacent angles, and they're all right angles.</li>
+            <li>Angles that form a <b>straight line</b> (a linear pair) are supplementary.</li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- Proofs -->
+      <details class="lesson">
+        <summary><span>4. Writing proofs (including the "missing diagram")</span></summary>
+        <div class="body">
+          <h4>Two-column proofs</h4>
+          <p>The left column has <b>statements</b>. The right column has <b>reasons</b>: givens, definitions, postulates and theorems. Your first statements usually come from the Given, and the last statement is always the Prove.</p>
+          <div class="callout tip"><b>Tips</b>
+            Mark the diagram with everything you're given (tick marks, arcs, right-angle boxes) · work backwards from the Prove ("what would I need to know to get this?") · every statement needs a reason · if you need triangles that aren't there, draw a helper segment ("two points determine a line").
+          </div>
+
+          <h4>The case of the missing diagram</h4>
+          <p>Sometimes a problem gives you a sentence instead of a picture. Set it up properly:</p>
+          <ol>
+            <li><b>Draw</b> a diagram that fits the sentence. Don't make it a special case by accident. Avoid drawing it isosceles or right unless the sentence says so.</li>
+            <li><b>Label</b> it with letters.</li>
+            <li>Write the <b>Given</b>: the "if" part (the hypothesis), using your letters.</li>
+            <li>Write the <b>Prove</b>: the "then" part (the conclusion), using your letters.</li>
+            <li>Then write the proof as usual.</li>
+          </ol>
+
+          <h4>Detour proofs</h4>
+          <p>Sometimes you can't prove the triangles you need are congruent right away. Prove a <i>different</i> pair congruent first, use CPCTC to get the extra part you're missing, then go back to the triangles you actually need.</p>
+        </div>
+      </details>
+
+      <!-- Triangle congruence -->
+      <details class="lesson">
+        <summary><span>5. Triangle congruence</span></summary>
+        <div class="body">
+          <p>Two triangles are <b>congruent</b> if all their corresponding sides and angles are congruent. You don't have to check all six, though. The shortcuts in the Essentials (SSS, SAS, ASA, AAS, HL) are enough.</p>
+          <ul>
+            <li><b>Order matters:</b> △ABC ≅ △DEF means A↔D, B↔E and C↔F. Match the letters to the parts that correspond.</li>
+            <li><b>Included</b> means "between". In SAS, the angle has to be made by the two sides. In ASA, the side has to connect the two angles.</li>
+            <li><b>CPCTC</b> (Corresponding Parts of Congruent Triangles are Congruent) comes <i>after</i> you prove the triangles congruent. It's how you get a segment or angle you actually want.</li>
+            <li><b>Isosceles triangle theorem:</b> if two sides of a triangle are congruent, the angles opposite them are congruent. The <b>converse</b> is true too: if two angles are congruent, the sides opposite them are congruent.</li>
+            <li><b>Equidistance:</b> if a point is on the perpendicular bisector of a segment, it's the same distance from both endpoints. Two points that are each equidistant from the endpoints determine the perpendicular bisector.</li>
+          </ul>
+          <div class="callout trap"><b>Common mistakes</b>Using SSA · using CPCTC too early · writing the triangle letters in the wrong order · forgetting the reflexive property for a shared side.</div>
+        </div>
+      </details>
+
+      <!-- Coordinates -->
+      <details class="lesson">
+        <summary><span>6. Midpoint &amp; slope on the coordinate plane</span></summary>
+        <div class="body">
+          <h4>Midpoint formula</h4>
+          <p>The midpoint is the "average point": add the two x's and divide by 2, then add the two y's and divide by 2. The midpoint of (x₁, y₁) and (x₂, y₂) is ((x₁+x₂)/2, (y₁+y₂)/2).</p>
+          <h4>Slope</h4>
+          <p>Slope measures steepness: <span class="mono">m = (y₂ − y₁) / (x₂ − x₁)</span>. Keep the points in the same order on the top and the bottom.</p>
+          <table class="vars">
+            <tr><th>Slope</th><th>What the line looks like</th></tr>
+            <tr><td>positive</td><td>goes up from left to right</td></tr>
+            <tr><td>negative</td><td>goes down from left to right</td></tr>
+            <tr><td>zero</td><td>horizontal</td></tr>
+            <tr><td>undefined</td><td>vertical (you'd be dividing by 0)</td></tr>
+          </table>
+          <ul>
+            <li><b>Parallel</b> non-vertical lines have the <b>same slope</b>.</li>
+            <li><b>Perpendicular</b> lines (neither vertical) have <b>opposite reciprocal</b> slopes: flip the fraction and change the sign. Their product is −1.</li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- Indirect proof -->
+      <details class="lesson">
+        <summary><span>7. Indirect proof</span></summary>
+        <div class="body">
+          <p>In an <b>indirect proof</b>, you show that the opposite of what you want to prove leads to something impossible. It's written as a paragraph, and the sentences matter.</p>
+          <ol>
+            <li><b>Assume</b> the opposite of what you want to prove: "Assume …"</li>
+            <li><b>Reason</b> from that assumption, using facts and theorems, until you reach a <b>contradiction</b>: something that goes against the given information or a known fact.</li>
+            <li><b>Conclude:</b> "This contradicts …, so the assumption is false. Therefore, …" and state what you wanted to prove.</li>
+          </ol>
+          <div class="callout trap"><b>Don't leave out the sentences!</b>A complete indirect proof clearly names the assumption, clearly says <i>what</i> it contradicts, and clearly states the final conclusion.</div>
+        </div>
+      </details>
+
+      <!-- Parallel lines -->
+      <details class="lesson">
+        <summary><span>8. Parallel lines</span></summary>
+        <div class="body">
+          <h4>Definitions</h4>
+          <ul>
+            <li><b>Parallel lines</b> are coplanar lines that do not intersect.</li>
+            <li>A <b>transversal</b> is a line that intersects two coplanar lines in two distinct points.</li>
+            <li>A transversal makes eight angles: AIA, AEA, CA, SSI and SSE pairs. See the diagram in the Essentials.</li>
+          </ul>
+
+          <h4>Proving lines are parallel</h4>
+          <p>Two lines cut by a transversal are parallel if <b>any one</b> of these is true:</p>
+          <ul>
+            <li>a pair of <b>AIA</b> is congruent</li>
+            <li>a pair of <b>AEA</b> is congruent</li>
+            <li>a pair of <b>CA</b> is congruent</li>
+            <li>a pair of <b>SSI</b> is supplementary</li>
+            <li>a pair of <b>SSE</b> is supplementary</li>
+          </ul>
+          <p>Also, two lines in a plane that are both perpendicular to the same line are parallel.</p>
+
+          <h4>The Parallel Postulate</h4>
+          <p>Through a point not on a line, there is <b>exactly one</b> line parallel to the given line.</p>
+
+          <h4>Given parallel lines, you can conclude…</h4>
+          <p>This works backwards from the list above. If two parallel lines are cut by a transversal, then <b>AIA, AEA and CA are congruent</b>, and <b>SSI and SSE are supplementary</b>.</p>
+          <div class="callout trap"><b>Direction matters in proofs</b>"The angles are congruent, so the lines are ∥" and "The lines are ∥, so the angles are congruent" are <i>different</i> theorems. Use the one that matches what you know and what you're trying to show.</div>
+        </div>
+      </details>
+    </section>
+
+    <!-- ===================== VIDEOS ===================== -->
+    <section class="block" id="videos">
+      <h2>▶️ Videos</h2>
+      <p class="sub">Short Khan Academy videos on the main topics.</p>
+      <div class="video-grid">
+        <figure class="video">
+          <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/8Ld8Csu4sEs?rel=0" title="Triangle congruence postulates" loading="lazy" allowfullscreen></iframe></div>
+          <figcaption>Triangle congruence postulates (Topic 5)</figcaption>
+        </figure>
+        <figure class="video">
+          <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/Ez_-RwV9WVo?rel=0" title="Midpoint formula" loading="lazy" allowfullscreen></iframe></div>
+          <figcaption>Midpoint formula (Topic 6)</figcaption>
+        </figure>
+        <figure class="video">
+          <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/V0xounKGEXs?rel=0" title="Parallel and perpendicular lines intro" loading="lazy" allowfullscreen></iframe></div>
+          <figcaption>Parallel &amp; perpendicular lines (slopes) (Topic 6)</figcaption>
+        </figure>
+        <figure class="video">
+          <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/H-E5rlpCVu4?rel=0" title="Angles, parallel lines and transversals" loading="lazy" allowfullscreen></iframe></div>
+          <figcaption>Angles, parallel lines &amp; transversals (Topic 8)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== PRACTICE ===================== -->
+    <section class="block" id="practice">
+      <h2>✏️ Practice</h2>
+      <p class="sub">Khan Academy practice sets open in a new tab. You get instant feedback and hints.</p>
+      <div class="practice-list">
+        <a class="practice-link" target="_blank" rel="noopener" href="https://www.khanacademy.org/math/geometry/hs-geo-congruence/hs-geo-triangle-theorems/e/line-and-angle-proofs">
+          <div class="t">Line and angle proofs</div><div class="d">Topics 2–4 · proof reasons</div><div class="go">Practice on Khan Academy →</div></a>
+        <a class="practice-link" target="_blank" rel="noopener" href="https://www.khanacademy.org/math/geometry/hs-geo-congruence/xff63fac4:hs-geo-congruent-triangles/e/congruent_triangles_1">
+          <div class="t">Determine congruent triangles</div><div class="d">Topic 5 · SSS, SAS, ASA, AAS</div><div class="go">Practice on Khan Academy →</div></a>
+        <a class="practice-link" target="_blank" rel="noopener" href="https://www.khanacademy.org/math/geometry/hs-geo-congruence/xff63fac4:hs-geo-congruent-triangles/e/prove-triangle-congruence">
+          <div class="t">Prove triangle congruence</div><div class="d">Topic 5 · proofs</div><div class="go">Practice on Khan Academy →</div></a>
+        <a class="practice-link" target="_blank" rel="noopener" href="https://www.khanacademy.org/math/geometry/hs-geo-analytic-geometry/hs-geo-distance-and-midpoints/e/midpoint_formula">
+          <div class="t">Midpoint formula</div><div class="d">Topic 6</div><div class="go">Practice on Khan Academy →</div></a>
+        <a class="practice-link" target="_blank" rel="noopener" href="https://www.khanacademy.org/math/geometry/hs-geo-analytic-geometry/hs-geo-parallel-perpendicular-lines/e/classifying-lines-as-parallel--perpendicular--or-neither">
+          <div class="t">Parallel &amp; perpendicular lines from a graph</div><div class="d">Topic 6 · slopes</div><div class="go">Practice on Khan Academy →</div></a>
+        <a class="practice-link" target="_blank" rel="noopener" href="https://www.khanacademy.org/math/cc-eighth-grade-math/cc-8th-geometry/cc-8th-angles-between-lines/e/parallel_lines_1">
+          <div class="t">Angles, parallel lines &amp; transversals</div><div class="d">Topic 8</div><div class="go">Practice on Khan Academy →</div></a>
+      </div>
+
+      <h3>Check yourself</h3>
+      <p>Quick checks on the basics. Try each one, then click to check.</p>
+      <ol class="qlist">
+        <li>Find the midpoint of (2, 4) and (8, 10).
+          <br><button class="reveal">Show answer</button><div class="answer">((2+8)/2, (4+10)/2) = <b>(5, 7)</b></div></li>
+        <li>Find the slope of the line through (1, 2) and (4, 11).
+          <br><button class="reveal">Show answer</button><div class="answer">(11 − 2) ÷ (4 − 1) = 9 ÷ 3 = <b>3</b></div></li>
+        <li>A line has slope 2/3. What is the slope of a line perpendicular to it?
+          <br><button class="reveal">Show answer</button><div class="answer">Opposite reciprocal: <b>−3/2</b></div></li>
+        <li>What is the supplement of a 65° angle? The complement of a 28° angle?
+          <br><button class="reveal">Show answer</button><div class="answer">180 − 65 = <b>115°</b>, and 90 − 28 = <b>62°</b></div></li>
+        <li>Two lines cross and one of the angles is 47°. What is its vertical angle?
+          <br><button class="reveal">Show answer</button><div class="answer"><b>47°</b>. Vertical angles are congruent.</div></li>
+        <li>In the Essentials diagram, what kind of pair are angles 2 and 6?
+          <br><button class="reveal">Show answer</button><div class="answer"><b>Corresponding angles (CA)</b>. They're in the same position at each intersection.</div></li>
+        <li>In the Essentials diagram, ℓ ∥ m and ∠4 = 70°. What is ∠6?
+          <br><button class="reveal">Show answer</button><div class="answer">4 and 6 are same-side interior angles, so they're supplementary: 180 − 70 = <b>110°</b></div></li>
+        <li>You know two sides of one triangle and the angle between them are congruent to the same parts of another triangle. Which shortcut proves them congruent?
+          <br><button class="reveal">Show answer</button><div class="answer"><b>SAS</b> (side-angle-side)</div></li>
+        <li>True or false: if two angles of a triangle and a side <i>not</i> between them match another triangle, the triangles are congruent.
+          <br><button class="reveal">Show answer</button><div class="answer"><b>True</b>, by AAS.</div></li>
+        <li>What are the three parts of a complete indirect proof?
+          <br><button class="reveal">Show answer</button><div class="answer"><b>Assume</b> the opposite → reason to a <b>contradiction</b> → <b>conclude</b> the assumption is false, so the statement is true.</div></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>tutorrd · made by a student, for students · Videos and practice by <a href="https://www.khanacademy.org" target="_blank" rel="noopener">Khan Academy</a></footer>
+
+  <script src="js/main.js"></script>
+  <script type="module" src="js/online.js"></script>
+</body>
+</html>
