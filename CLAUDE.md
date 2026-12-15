@@ -32,4 +32,4 @@ Edit the `#this-week` section of each class page.
 - Verify every link before adding it.
 
 ## Hosting
-This is a static site, so any free static host works (Netlify, Vercel, GitHub Pages). The plan is a custom domain at about $10–15/yr.
+GitHub Pages from the `main` branch of hgwv/tutorrd. Live at https://tutorrd.org (domain bought on Porkbun; DNS has the 4 GitHub Pages A records plus a `www` CNAME to hgwv.github.io). Don't delete the `CNAME` file.
