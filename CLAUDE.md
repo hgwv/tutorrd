@@ -13,13 +13,12 @@ Plain HTML, CSS and JS. There is nothing to install. Open `index.html` in a brow
 - `geometry.html`: the Geometry class page (honors geometry; current unit: parallel lines & proofs, covering everything from the basics through triangle congruence, midpoint/slope, indirect proof and parallel lines). Built from Henry's Test I topics sheet.
 - `css/style.css`: all the styles, shared by every page
 - `js/main.js`: "Show answer" buttons, plus the energy chart practice tool (it only runs on pages that have `#energy-calc`). Students have to fill in every box and press Check before "Show solution" unlocks.
-- `js/online.js` + `js/firebase-config.js`: the "X online" badge next to the logo. It uses Firebase Realtime Database presence (free Spark plan). The badge stays hidden until `firebase-config.js` has a config with `databaseURL`. Every page needs the `#online-badge` span and `<script type="module" src="js/online.js">`.
+- Visitor stats: GoatCounter (code `hgwv`, dashboard at https://hgwv.goatcounter.com). Every page has the GoatCounter `<script>` tag right before `</body>`. No cookies, no personal data. Henry chose this instead of a live "X online" counter.
 - `img/`: the tesseract logo (`logo.svg`) and the browser-tab icons (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`). Every page links them in `<head>`.
-- `database.rules.json`: the Realtime Database rules. Paste them into Firebase console → Realtime Database → Rules. They only allow reading `/online` and writing a single timestamp per visitor.
 
 ## Adding a new class
 1. Copy `physics.html` to `<class>.html` and replace the content inside `<main>`.
-2. Add a tab to the `<nav class="class-tabs">` in **every** page. Keep the `#online-badge` span and the `online.js` script tag.
+2. Add a tab to the `<nav class="class-tabs">` in **every** page. Keep the GoatCounter script tag.
 3. Add a card for it in `index.html`'s `.class-grid`.
 
 ## Weekly update
